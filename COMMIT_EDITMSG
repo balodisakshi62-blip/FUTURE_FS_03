@@ -1,0 +1,3 @@
+Add .gitattributes to normalize line endings
+
+Add a .gitattributes file that enables automatic text detection and LF normalization ("* text=auto"). This ensures consistent line endings across platforms and helps avoid CRLF-related diffs and tooling issues.
